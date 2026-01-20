@@ -1,10 +1,230 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>AMI TRADE</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AMI TRADE - Premium Clothing Store</title>
+<style>
+  /* Reset and base */
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fafafa;
+    color: #333;
+  }
+  header {
+    background: linear-gradient(90deg, #0b3d91, #145da0);
+    padding: 25px 40px;
+    color: white;
+    text-align: center;
+    font-weight: 700;
+    font-size: 2.8rem;
+    letter-spacing: 4px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  }
+  nav {
+    background: #0b3d91;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+  }
+  nav a:hover {
+    color: #ffd700;
+  }
+  main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  h2.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #0b3d91;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 30px;
+  }
+  .product-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(11, 61, 145, 0.2);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+  .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(11, 61, 145, 0.35);
+  }
+  .product-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+  .product-info {
+    padding: 20px;
+  }
+  .product-info h3 {
+    color: #0b3d91;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .product-info p.description {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+    min-height: 50px;
+  }
+  .product-info p.price {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #145da0;
+    margin-bottom: 20px;
+  }
+  .btn {
+    display: inline-block;
+    background: #0b3d91;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+  }
+  .btn:hover {
+    background: #ffd700;
+    color: #0b3d91;
+  }
+  .contact-section {
+    background: #0b3d91;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 60px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(11, 61, 145, 0.3);
+  }
+  .contact-section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  .contact-numbers {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+  }
+  .whatsapp-btn {
+    display: inline-block;
+    background: #25d366;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.6);
+    transition: background 0.3s ease;
+  }
+  .whatsapp-btn:hover {
+    background: #1ebe57;
+  }
+  footer {
+    margin-top: 60px;
+    padding: 20px 0;
+    background: #145da0;
+    color: white;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 1rem;
+  }
+
+  /* Responsive */
+  @media(max-width: 600px) {
+    nav {
+      flex-direction: column;
+      gap: 15px;
+    }
+    .product-image {
+      height: 220px;
+    }
+  }
+</style>
 </head>
 <body>
-  <h1>Welcome to AMI TRADE</h1>
-  <p>Your trusted clothing store.</p>
+
+<header>AMI TRADE</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Men</a>
+  <a href="#">Women</a>
+  <a href="#">Kids</a>
+  <a href="#">Contact</a>
+</nav>
+
+<main>
+  <h2 class="section-title">Featured Products</h2>
+  <div class="products">
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="Men's Formal Shirt" class="product-image" />
+      <div class="product-info">
+        <h3>Men's Formal Shirt</h3>
+        <p class="description">Premium cotton fabric, perfect for office and parties.</p>
+        <p class="price">₹1,299</p>
+        <a href="https://wa.me/919301257541?text=Hello%20AMI%20TRADE,%20I%20want%20to%20order%20Men's%20Formal%20Shirt" class="btn" target="_blank">Order on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=400&q=80" alt="Women's Ethnic Dress" class="product-image" />
+      <div class="product-info">
+        <h3>Women's Ethnic Dress</h3>
+        <p class="description">Elegant design with rich fabrics for special occasions.</p>
+        <p class="price">₹1,799</p>
+        <a href="https://wa.me/919098773684?text=Hello%20AMI%20TRADE,%20I%20want%20to%20order%20Women's%20Ethnic%20Dress" class="btn" target="_blank">Order on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=80" alt="Kids T-Shirt" class="product-image" />
+      <div class="product-info">
+        <h3>Kids Graphic T-Shirt</h3>
+        <p class="description">Soft and colorful cotton tee for kids.</p>
+        <p class="price">₹699</p>
+        <a href="https://wa.me/9193012057541?text=Hello%20AMI%20TRADE,%20I%20want%20to%20order%20Kids%20Graphic%20T-Shirt" class="btn" target="_blank">Order on WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <p class="contact-numbers">
+      📞 +91 93012 57541 &nbsp;|&nbsp; 📞 +91 9098 77364
+    </p>
+    <a href="https://wa.me/9193012057541" target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 AMI TRADE. All Rights Reserved.
+</footer>
+
 </body>
 </html>
